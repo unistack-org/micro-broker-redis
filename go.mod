@@ -3,8 +3,8 @@ module go.unistack.org/micro-broker-redis/v3
 go 1.26.0
 
 require (
-	github.com/redis/go-redis/extra/rediscmd/v9 v9.23.0
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/extra/rediscmd/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.0
 	go.unistack.org/micro/v3 v3.11.51
 )
 
@@ -17,7 +17,7 @@ require (
 	github.com/matoous/go-nanoid v1.5.1 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
 	go.unistack.org/micro-proto/v3 v3.4.1 // indirect
-	golang.org/x/sys v0.48.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	google.golang.org/protobuf v1.36.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
