@@ -3,7 +3,7 @@ module go.unistack.org/micro-broker-redis/v3
 go 1.26.0
 
 require (
-	github.com/redis/go-redis/extra/rediscmd/v9 v9.24.0
+	github.com/redis/go-redis/extra/rediscmd/v9 v9.24.1
 	github.com/redis/go-redis/v9 v9.24.1
 	go.unistack.org/micro/v3 v3.11.51
 )
